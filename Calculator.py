@@ -25,5 +25,9 @@ def calculator():
             print("exiting the calculator...")
             break
 if __name__=="__main__":
+<<<<<<< HEAD
     calculator()
     
+=======
+    calculator()
+>>>>>>> 740c2abefa849c01e8fe099f9c4379dd1bb07566
